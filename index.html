@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KlyroPixel — Responsive Web Design &amp; Frontend Development</title>
+  <meta name="description" content="KlyroPixel builds clean, responsive websites, landing pages, and redesigns for small businesses and founders. Explore concept case studies, clear deliverables, and start a project.">
+  <meta name="author" content="KlyroPixel">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f2ec">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="KlyroPixel — Responsive Web Design &amp; Frontend Development">
+  <meta property="og:description" content="Clean, responsive websites, landing pages, and frontend builds with clear deliverables and honest communication.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KlyroPixel">
+  <meta property="og:image" content="./assets/klyropixel-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="KlyroPixel — Web Design &amp; Frontend Development">
+  <meta name="twitter:description" content="Responsive websites, landing pages, and website redesigns crafted with clean HTML, CSS, and JavaScript.">
+  <meta name="twitter:image" content="./assets/klyropixel-logo.png">
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <!-- Editorial Font Pairing: Newsreader + Inter + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "KlyroPixel",
+    "description": "Independent digital design and frontend development studio building responsive, accessible, fast-loading websites.",
+    "email": "mailto:hemacharantalluri@gmail.com",
+    "serviceType": [
+      "Responsive Website Development",
+      "Landing Page Design",
+      "Website Redesign",
+      "Frontend Development",
+      "Website Maintenance"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Architectural Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="KlyroPixel Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="44" cy="49" r="26" fill="#1b17ff"/>
+            <line x1="145" y1="49" x2="94" y2="135" stroke="#1b17ff" stroke-width="52" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">KlyroPixel</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="nav-cta">Start a project</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link"><span>Home</span><span class="mono-idx">01</span></a></li>
+          <li><a href="#work" class="mobile-nav-link"><span>Work</span><span class="mono-idx">02</span></a></li>
+          <li><a href="#services" class="mobile-nav-link"><span>Services</span><span class="mono-idx">03</span></a></li>
+          <li><a href="#about" class="mobile-nav-link"><span>About</span><span class="mono-idx">04</span></a></li>
+          <li><a href="#contact" class="mobile-nav-link"><span>Contact</span><span class="mono-idx">05</span></a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+          <a href="#contact" class="btn btn-primary btn-full">Start a project</a>
+          <p class="mobile-availability">
+            <span class="avail-dot" aria-hidden="true"></span>
+            <span>Available for new commissions</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Chapter 01: Editorial Cover Hero (Warm Ivory) -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-topline">
+          <p class="hero-status">
+            <span class="avail-dot" aria-hidden="true"></span>
+            <span id="availability-text">Available for new projects worldwide</span>
+          </p>
+          <p class="hero-descriptor">Independent Digital Design &amp; Frontend Studio</p>
+        </div>
+
+        <div class="hero-masthead">
+          <h1 class="hero-title">
+            Thoughtful websites.<br>
+            Made to <em>move businesses forward.</em>
+          </h1>
+
+          <div class="hero-side">
+            <p class="hero-subtitle">
+              We design and build thoughtful digital experiences for businesses ready to make a better impression online.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">
+                <span>Start a Project</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="#work" class="btn btn-text">
+                <span>View Our Work</span>
+                <span class="btn-arrow" aria-hidden="true">&darr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Asymmetrical Editorial Diptych (Real Studio Photography) -->
+        <div class="hero-diptych" aria-label="Selected studio direction photography">
+          <figure class="diptych-main">
+            <div class="diptych-frame">
+              <img src="./assets/nova-editorial.jpg" alt="Minimalist editorial print books and sculptural black sphere on pale plaster" width="1344" height="756" fetchpriority="high" decoding="async">
+            </div>
+            <figcaption>
+              <span>Plate 01</span>
+              <span>Editorial identity &amp; print-inspired grid study</span>
+            </figcaption>
+          </figure>
+
+          <figure class="diptych-secondary">
+            <div class="diptych-frame">
+              <img src="./assets/mono-lookbook.jpg" alt="Tailored beige linen coat and off-white cotton shirt on a matte charcoal rail" width="864" height="1152" decoding="async">
+            </div>
+            <figcaption>
+              <span>Plate 02</span>
+              <span>Minimalist fashion storefront direction</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Quiet Discipline Strip -->
+        <div class="discipline-strip" aria-label="Studio capabilities">
+          <span>Web Design</span>
+          <i aria-hidden="true">/</i>
+          <span>Responsive Development</span>
+          <i aria-hidden="true">/</i>
+          <span>Landing Pages</span>
+          <i aria-hidden="true">/</i>
+          <span>Website Redesign</span>
+          <i aria-hidden="true">/</i>
+          <span>Frontend Engineering</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Selected Work (Deep Warm Stone — Visual Highlight) -->
+    <section class="section section-stone" id="work">
+      <div class="container">
+        <div class="work-header reveal">
+          <div class="work-header-left">
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title work-title">Portfolio <em>Studies</em></h2>
+          </div>
+          <div class="work-header-right">
+            <p class="work-count">03 Concepts</p>
+            <p class="section-note">
+              Self-initiated <strong>concept projects</strong>—not commissioned client work—built to show how art direction, typography, and responsive layout adapt across industries.
+            </p>
+          </div>
+        </div>
+
+        <!-- Featured Lead Showcase: 01 Nova Studio (Full Width) -->
+        <article class="lead-project reveal">
+          <div class="device-stage stage-nova stage-lead" aria-hidden="true">
+            <div class="mock-desktop">
+              <div class="mock-chrome">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-url">novastudio.design</span>
+              </div>
+              <div class="nova-web">
+                <div class="nw-nav">
+                  <span class="nw-brand">NOVA<sup>®</sup></span>
+                  <span class="nw-links">Work &nbsp; Studio &nbsp; Journal</span>
+                  <span class="nw-cta">Inquire</span>
+                </div>
+                <div class="nw-hero">
+                  <div class="nw-copy">
+                    <span class="nw-kicker">Branding &amp; Direction</span>
+                    <div class="nw-headline">We shape<br>enduring <em>identities.</em></div>
+                    <p class="nw-sub">Editorial systems for architecture, culture, and independent founders.</p>
+                    <div class="nw-indices">
+                      <span>01 Identity</span>
+                      <span>02 Print</span>
+                      <span>03 Digital</span>
+                    </div>
+                  </div>
+                  <div class="nw-photo-wrap">
+                    <img src="./assets/nova-editorial.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mock-mobile mock-mobile-nova">
+              <div class="mock-notch"></div>
+              <div class="nm-screen">
+                <div class="nm-head">
+                  <span>NOVA<sup>®</sup></span>
+                  <span class="nm-dot"></span>
+                </div>
+                <div class="nm-photo">
+                  <img src="./assets/nova-editorial.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async">
+                </div>
+                <div class="nm-title">Enduring<br>identities.</div>
+                <span class="nm-btn">View work &rarr;</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lead-project-info">
+            <div class="lead-title-col">
+              <div class="case-meta">
+                <span class="mono-idx">01</span>
+                <span class="case-kind">Creative Branding Agency</span>
+                <span class="case-demo-label">Concept project</span>
+              </div>
+              <h3 class="case-title">Nova Studio</h3>
+            </div>
+
+            <div class="lead-desc-col">
+              <p class="case-summary">
+                A black, white, and coral branding agency concept built around strong editorial typography, generous negative space, and photography-led case studies across desktop and mobile.
+              </p>
+              <div class="lead-actions">
+                <span class="lead-tech">HTML5 &middot; CSS Grid &middot; Vanilla JS</span>
+                <button type="button" class="case-link" data-project="nova">
+                  <span>View concept details</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Architectural Grid: 02 Mono Store & 03 Brew House -->
+        <div class="project-duo">
+          <!-- Concept 02: Mono Store -->
+          <article class="duo-card reveal">
+            <div class="device-stage stage-mono stage-duo" aria-hidden="true">
+              <div class="mock-desktop">
+                <div class="mock-chrome mock-chrome-light">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">monostore.co</span>
+                </div>
+                <div class="mono-web">
+                  <div class="mw-nav">
+                    <span class="mw-brand">MONO</span>
+                    <span class="mw-links">New In &nbsp; Coats &nbsp; Bags</span>
+                    <span class="mw-bag">Bag (02)</span>
+                  </div>
+                  <div class="mw-grid">
+                    <div class="mw-product">
+                      <div class="mw-img">
+                        <img src="./assets/mono-lookbook.jpg" alt="" width="864" height="1152" loading="lazy" decoding="async">
+                      </div>
+                      <div class="mw-info">
+                        <span class="mw-name">Linen Trench Coat</span>
+                        <span class="mw-price">$280</span>
+                      </div>
+                      <span class="mw-cat">Sand &middot; XS&ndash;XL</span>
+                    </div>
+                    <div class="mw-product">
+                      <div class="mw-img">
+                        <img src="./assets/mono-tote.jpg" alt="" width="864" height="1152" loading="lazy" decoding="async">
+                      </div>
+                      <div class="mw-info">
+                        <span class="mw-name">Structured Wool Tote</span>
+                        <span class="mw-price">$195</span>
+                      </div>
+                      <span class="mw-cat">Charcoal &middot; One Size</span>
+                    </div>
+                  </div>
+                  <div class="mw-strip">
+                    <span>Autumn Wardrobe</span>
+                    <span>Shop &rarr;</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-mobile mock-mobile-mono">
+                <div class="mock-notch"></div>
+                <div class="mm-screen">
+                  <div class="mm-head">
+                    <span>MONO</span>
+                    <span>02</span>
+                  </div>
+                  <div class="mm-photo">
+                    <img src="./assets/mono-tote.jpg" alt="" width="864" height="1152" loading="lazy" decoding="async">
+                  </div>
+                  <div class="mm-meta">
+                    <span>Wool Tote</span>
+                    <span>$195</span>
+                  </div>
+                  <span class="mm-btn">Add to bag</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="duo-body">
+              <div class="case-meta">
+                <span class="mono-idx">02</span>
+                <span class="case-kind">Fashion E-commerce</span>
+                <span class="case-demo-label">Concept project</span>
+              </div>
+              <h3 class="case-title">Mono Store</h3>
+              <p class="case-summary">
+                A calm, gallery-paced fashion storefront in beige, white, and charcoal with uniform product grids and clear pricing.
+              </p>
+              <div class="duo-footer">
+                <span class="lead-tech">HTML5 &middot; CSS3 &middot; Responsive UI</span>
+                <button type="button" class="case-link" data-project="mono">
+                  <span>View concept details</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concept 03: Brew House -->
+          <article class="duo-card reveal">
+            <div class="device-stage stage-brew stage-duo" aria-hidden="true">
+              <div class="mock-desktop">
+                <div class="mock-chrome mock-chrome-dark">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">brewhouse.cafe</span>
+                </div>
+                <div class="brew-web">
+                  <div class="bw-hero">
+                    <img src="./assets/brew-cafe.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async">
+                    <div class="bw-scrim"></div>
+                    <div class="bw-nav">
+                      <span class="bw-brand">Brew House</span>
+                      <span class="bw-links">Menu &nbsp; Reserve</span>
+                    </div>
+                    <div class="bw-hero-copy">
+                      <span class="bw-kicker">Roasted Daily &middot; Est. 2019</span>
+                      <div class="bw-headline">Slow mornings,<br>small-batch coffee.</div>
+                      <span class="bw-cta">Reserve a table</span>
+                    </div>
+                  </div>
+                  <div class="bw-menu-strip">
+                    <div><span>Flat White</span><strong>$4.75</strong></div>
+                    <div><span>Pour-Over</span><strong>$4.50</strong></div>
+                    <div><span>Croissant</span><strong>$4.25</strong></div>
+                  </div>
+                  <div class="bw-location-bar">
+                    <span>214 Alder Street &middot; Daily 07:30&ndash;17:00</span>
+                    <span>Walk-ins welcome</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-mobile mock-mobile-brew">
+                <div class="mock-notch"></div>
+                <div class="bm-screen">
+                  <div class="bm-photo">
+                    <img src="./assets/brew-cafe.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async">
+                  </div>
+                  <div class="bm-body">
+                    <span class="bm-brand">Brew House</span>
+                    <div class="bm-row"><span>Flat White</span><span>$4.75</span></div>
+                    <div class="bm-row"><span>Croissant</span><span>$4.25</span></div>
+                    <span class="bm-btn">Reserve table</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="duo-body">
+              <div class="case-meta">
+                <span class="mono-idx">03</span>
+                <span class="case-kind">Independent Coffee Shop</span>
+                <span class="case-demo-label">Concept project</span>
+              </div>
+              <h3 class="case-title">Brew House</h3>
+              <p class="case-summary">
+                A warm walnut-brown, cream, and copper cafe website pairing morning light photography with a crisp menu strip and table reservations.
+              </p>
+              <div class="duo-footer">
+                <span class="lead-tech">HTML5 &middot; Flexbox &middot; Vanilla JS</span>
+                <button type="button" class="case-link" data-project="brew">
+                  <span>View concept details</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Services (Warm Ivory Editorial Ledger) -->
+    <section class="section" id="services">
+      <div class="container services-layout">
+        <div class="services-aside reveal">
+          <p class="eyebrow">Services</p>
+          <h2 class="section-title">What I build.</h2>
+          <p class="section-note">
+            Focused web design and frontend engineering for brands that prefer lasting clarity over short-lived trends.
+          </p>
+        </div>
+
+        <ol class="services-ledger">
+          <li class="ledger-row reveal">
+            <span class="mono-idx">01</span>
+            <div class="ledger-body">
+              <h3>Business Website Development</h3>
+              <p>Complete single-page and multi-page websites structured to present your offer clearly and work smoothly across phone, tablet, and desktop.</p>
+              <dl class="service-meta">
+                <div><dt>Includes</dt><dd>Custom layout, responsive build, SEO metadata, accessible HTML</dd></div>
+                <div><dt>Best for</dt><dd>Small businesses, startups, agencies &amp; personal brands</dd></div>
+                <div><dt>You receive</dt><dd>Clean source files ready to host on Vercel or any static server</dd></div>
+              </dl>
+            </div>
+            <span class="ledger-tag">Full build</span>
+          </li>
+
+          <li class="ledger-row reveal">
+            <span class="mono-idx">02</span>
+            <div class="ledger-body">
+              <h3>Landing Page Design</h3>
+              <p>Focused launch and service pages built around clear hierarchy, strong visuals, and straightforward calls to action.</p>
+              <dl class="service-meta">
+                <div><dt>Includes</dt><dd>Section copy flow, responsive UI, interactive states &amp; inquiry CTA</dd></div>
+                <div><dt>Best for</dt><dd>Product launches, campaigns, consultants &amp; freelancers</dd></div>
+                <div><dt>You receive</dt><dd>A fast, conversion-focused single-page website ready to share</dd></div>
+              </dl>
+            </div>
+            <span class="ledger-tag">Single page</span>
+          </li>
+
+          <li class="ledger-row reveal">
+            <span class="mono-idx">03</span>
+            <div class="ledger-body">
+              <h3>Website Redesign</h3>
+              <p>Thoughtful overhauls for dated or cluttered websites—improving typography, spacing, navigation clarity, and mobile ergonomics.</p>
+              <dl class="service-meta">
+                <div><dt>Includes</dt><dd>Visual &amp; UX audit, refreshed typography, color system &amp; mobile layout</dd></div>
+                <div><dt>Best for</dt><dd>Existing businesses outgrowing an old template or slow page</dd></div>
+                <div><dt>You receive</dt><dd>A modernized, consistent frontend built on clean code</dd></div>
+              </dl>
+            </div>
+            <span class="ledger-tag">Refresh</span>
+          </li>
+
+          <li class="ledger-row reveal">
+            <span class="mono-idx">04</span>
+            <div class="ledger-body">
+              <h3>Frontend Development</h3>
+              <p>Translating approved designs, sketches, or brand guidelines into semantic HTML, organized CSS, and lean vanilla JavaScript.</p>
+              <dl class="service-meta">
+                <div><dt>Includes</dt><dd>Responsive grids, keyboard controls, subtle motion &amp; asset optimization</dd></div>
+                <div><dt>Best for</dt><dd>Founders, designers &amp; agencies needing reliable UI engineering</dd></div>
+                <div><dt>You receive</dt><dd>Maintainable, well-structured HTML5, CSS3 &amp; JavaScript files</dd></div>
+              </dl>
+            </div>
+            <span class="ledger-tag">UI code</span>
+          </li>
+
+          <li class="ledger-row reveal">
+            <span class="mono-idx">05</span>
+            <div class="ledger-body">
+              <h3>E-commerce Website Design</h3>
+              <p>Clean, product-first storefront interfaces featuring uniform photography grids, readable pricing, and calm shopping flows.</p>
+              <dl class="service-meta">
+                <div><dt>Includes</dt><dd>Catalog grid, product showcase layout, bag UI &amp; mobile browsing polish</dd></div>
+                <div><dt>Best for</dt><dd>Independent brands, fashion labels, makers &amp; online stores</dd></div>
+                <div><dt>You receive</dt><dd>Responsive storefront frontend ready to pair with your checkout backend</dd></div>
+              </dl>
+            </div>
+            <span class="ledger-tag">Storefront</span>
+          </li>
+
+          <li class="ledger-row reveal">
+            <span class="mono-idx">06</span>
+            <div class="ledger-body">
+              <h3>Website Maintenance</h3>
+              <p>Ongoing refinements, content updates, responsive bug fixes, and performance checks so your site stays sharp after launch.</p>
+              <dl class="service-meta">
+                <div><dt>Includes</dt><dd>Text/image updates, layout fixes, link audits &amp; speed hygiene</dd></div>
+                <div><dt>Best for</dt><dd>Teams without an in-house frontend developer</dd></div>
+                <div><dt>You receive</dt><dd>Updated, verified site files with a summary of every change</dd></div>
+              </dl>
+            </div>
+            <span class="ledger-tag">Ongoing</span>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Realistic Project Delivery Expectations -->
+      <div class="container">
+        <div class="expectations-bar reveal" aria-label="Project delivery expectations">
+          <div class="expect-head">
+            <p class="eyebrow">Working Together</p>
+            <h3>Clear expectations, no guesswork.</h3>
+          </div>
+          <div class="expect-grid">
+            <div class="expect-item">
+              <span class="mono-idx">01</span>
+              <strong>Scope agreed upfront</strong>
+              <p>Pages, features, and revisions are confirmed before development begins so both sides stay aligned.</p>
+            </div>
+            <div class="expect-item">
+              <span class="mono-idx">02</span>
+              <strong>Steady progress updates</strong>
+              <p>You receive clear milestone previews to review layout, copy, and mobile behavior as the build takes shape.</p>
+            </div>
+            <div class="expect-item">
+              <span class="mono-idx">03</span>
+              <strong>Clean source handoff</strong>
+              <p>Final deliverables include organized HTML, CSS, JavaScript, local assets, and setup notes for deployment.</p>
+            </div>
+            <div class="expect-item">
+              <span class="mono-idx">04</span>
+              <strong>Honest timelines</strong>
+              <p>Delivery schedules depend on project scope and content readiness—estimated realistically after your brief.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 04: About & Principles (Obsidian Charcoal Contrast Chapter) -->
+    <section class="section section-dark" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-left reveal">
+            <p class="eyebrow eyebrow-light">About KlyroPixel</p>
+            <blockquote class="about-quote">
+              “Restraint is what makes digital work feel considered—every line earns its place.”
+            </blockquote>
+          </div>
+
+          <div class="about-right reveal">
+            <p class="about-lead">
+              KlyroPixel is an independent web design and frontend studio creating refined, responsive, and user-friendly websites for clients everywhere.
+            </p>
+            <p class="about-text">
+              Every project begins with clarity: what needs to be communicated, who is reading it, and how to give it visual poise without unnecessary clutter. The code stays lean and readable so your site loads quickly and remains easy to maintain.
+            </p>
+
+            <div class="process-strip" aria-label="How a project runs">
+              <div class="process-step">
+                <span class="mono-idx mono-light">01</span>
+                <strong>Discover</strong>
+                <span>Understand your goals, audience, and content.</span>
+              </div>
+              <div class="process-step">
+                <span class="mono-idx mono-light">02</span>
+                <strong>Plan</strong>
+                <span>Agree on structure, pages, and scope.</span>
+              </div>
+              <div class="process-step">
+                <span class="mono-idx mono-light">03</span>
+                <strong>Design &amp; Build</strong>
+                <span>Craft the visual system and clean frontend code.</span>
+              </div>
+              <div class="process-step">
+                <span class="mono-idx mono-light">04</span>
+                <strong>Review &amp; Deliver</strong>
+                <span>Test mobile, contrast, links, and hand off files.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dark-divider" id="why-us">
+          <div class="section-head reveal">
+            <p class="eyebrow eyebrow-light">Why KlyroPixel</p>
+            <h2 class="section-title title-light">Principles behind every build.</h2>
+          </div>
+
+          <div class="principles-grid principles-dark">
+            <div class="principle-item reveal">
+              <span class="principle-num num-light">I.</span>
+              <h3>Thoughtful Design</h3>
+              <p>Timeless editorial hierarchy, disciplined whitespace, and refined color pairings that age gracefully.</p>
+            </div>
+            <div class="principle-item reveal">
+              <span class="principle-num num-light">II.</span>
+              <h3>Responsive Development</h3>
+              <p>Fluid layouts crafted carefully across phone, tablet, and widescreen monitors with zero overflow.</p>
+            </div>
+            <div class="principle-item reveal">
+              <span class="principle-num num-light">III.</span>
+              <h3>Clean Code</h3>
+              <p>Semantic markup, organized stylesheets, and zero bloat for fast loading and straightforward upkeep.</p>
+            </div>
+            <div class="principle-item reveal">
+              <span class="principle-num num-light">IV.</span>
+              <h3>Attention to Detail</h3>
+              <p>Sharp alignment, accessible contrast ratios, clear keyboard focus states, and subtle motion.</p>
+            </div>
+            <div class="principle-item reveal">
+              <span class="principle-num num-light">V.</span>
+              <h3>Clear Communication</h3>
+              <p>Direct updates, honest timelines, and collaborative checkpoints from kickoff through delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 05: Contact (Warm Ivory) -->
+    <section class="section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-aside reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Start a <em>conversation.</em></h2>
+          <p class="contact-intro">
+            Share a short note about what you’re building, your timeline, and any references you admire. Or write directly by email.
+          </p>
+
+          <div class="contact-direct">
+            <span class="direct-caption">Direct email</span>
+            <div class="direct-email-row">
+              <a href="mailto:hemacharantalluri@gmail.com" class="direct-email" id="direct-email-link">
+                <span id="direct-email-text">hemacharantalluri@gmail.com</span>
+              </a>
+              <button type="button" class="copy-email-btn" id="copy-email-btn">Copy</button>
+            </div>
+            <span class="copy-email-status" id="copy-email-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="fiverr-cta-wrap" id="fiverr-cta-wrap" hidden>
+            <a href="#" id="fiverr-cta-link" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <span>Hire via Fiverr</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <p class="contact-honest-note">
+            <strong>Note on this form:</strong> No backend server is connected yet, so submitting validates your entries and prepares a ready-to-send email draft or copyable message instead of pretending it was delivered automatically.
+          </p>
+        </div>
+
+        <div class="contact-form-column reveal">
+          <form id="contact-form" class="editorial-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  required
+                  aria-describedby="name-error"
+                >
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                >
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-project-type">Project type</label>
+                <select
+                  id="contact-project-type"
+                  name="projectType"
+                  required
+                  aria-describedby="project-type-error"
+                >
+                  <option value="" disabled selected>Choose one</option>
+                  <option value="Business Website Development">Business Website Development</option>
+                  <option value="Landing Page Design">Landing Page Design</option>
+                  <option value="Website Redesign">Website Redesign</option>
+                  <option value="Frontend Development">Frontend Development</option>
+                  <option value="E-commerce Website Design">E-commerce Website Design</option>
+                  <option value="Website Maintenance">Website Maintenance</option>
+                  <option value="Other / General Inquiry">Other / General Inquiry</option>
+                </select>
+                <span class="field-error" id="project-type-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-budget">Budget <span class="label-optional">(optional)</span></label>
+                <select id="contact-budget" name="budget">
+                  <option value="" selected>Prefer not to say</option>
+                  <option value="Under $500">Under $500</option>
+                  <option value="$500 – $1,000">$500 – $1,000</option>
+                  <option value="$1,000 – $2,500">$1,000 – $2,500</option>
+                  <option value="$2,500+">$2,500+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Project details</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="A brief note on what you're building, pages needed, and ideal timeline."
+                required
+                aria-describedby="message-error"
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-primary">
+                <span>Prepare message</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <span class="form-hint">Configurable in <code>script.js</code></span>
+            </div>
+          </form>
+
+          <!-- Honest Frontend Draft Panel -->
+          <div id="form-result" class="form-result" hidden aria-live="polite">
+            <p class="eyebrow">Draft ready</p>
+            <h3>Send your inquiry</h3>
+            <p class="result-intro">
+              Because this site runs purely in the browser, nothing has been sent yet. Open the formatted draft in your email app or copy it below.
+            </p>
+            <pre class="draft-preview" id="draft-preview"></pre>
+            <div class="result-actions">
+              <a href="#" id="mailto-draft-btn" class="btn btn-primary">Open in email app</a>
+              <button type="button" id="copy-draft-btn" class="btn btn-outline">Copy message</button>
+              <button type="button" id="reset-form-btn" class="btn btn-text">Edit details</button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="KlyroPixel Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="44" cy="49" r="26" fill="#1b17ff"/>
+                <line x1="145" y1="49" x2="94" y2="135" stroke="#1b17ff" stroke-width="52" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">KlyroPixel</span>
+          </a>
+          <p>Independent digital design &amp; frontend development.</p>
+        </div>
+
+        <nav class="footer-nav-col" aria-label="Footer navigation">
+          <h3 class="footer-col-title">Navigation</h3>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <nav class="footer-nav-col" aria-label="Footer services">
+          <h3 class="footer-col-title">Services</h3>
+          <a href="#services">Business Websites</a>
+          <a href="#services">Landing Pages</a>
+          <a href="#services">Website Redesign</a>
+          <a href="#services">Frontend Dev</a>
+          <a href="#services">E-commerce UI</a>
+          <a href="#services">Maintenance</a>
+        </nav>
+
+        <div class="footer-connect">
+          <a href="mailto:hemacharantalluri@gmail.com" class="footer-email" id="footer-email-link">hemacharantalluri@gmail.com</a>
+          <ul class="social-links" id="social-links" aria-label="Social profiles" hidden></ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">KlyroPixel</div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> KlyroPixel. All rights reserved.</p>
+        <p>Hand-coded with HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Editorial Concept Notes Modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close concept notes">
+        Close &times;
+      </button>
+
+      <div class="modal-meta">
+        <span class="case-demo-label">Concept project</span>
+        <span class="case-kind" id="modal-category"></span>
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" width="1344" height="756" loading="eager">
+      </div>
+
+      <div class="modal-case-study">
+        <div class="modal-cs-block">
+          <h4>Design problem</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-cs-block">
+          <h4>Design approach</h4>
+          <p id="modal-approach"></p>
+        </div>
+      </div>
+
+      <div class="modal-details">
+        <div>
+          <h4>Key features</h4>
+          <ul id="modal-highlights" class="modal-list"></ul>
+        </div>
+        <div>
+          <h4>Technologies used</h4>
+          <ul id="modal-tech" class="modal-tech-list"></ul>
+          <h4 class="modal-palette-heading">Color palette</h4>
+          <div id="modal-palette" class="modal-palette"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <p class="modal-disclaimer">
+          Self-initiated concept project by KlyroPixel—not commissioned client work.
+        </p>
+        <a href="#contact" class="btn btn-primary" id="modal-cta">Discuss a similar site</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
